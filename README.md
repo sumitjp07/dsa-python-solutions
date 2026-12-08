@@ -1,19 +1,19 @@
 # DSA Python Solutions
 
-Daily verified **Python 3** Data Structures & Algorithms solutions solved across competitive programming and interview-prep platforms.
+Python 3 solutions for Data Structures and Algorithms problems across LeetCode, HackerRank, CodeChef, and HackerEarth.
 
-## Solved Summary
+## Summary
 
-| Platform | Solved Count | Directory |
+| Platform | Solved | Directory |
 |---|---:|---|
 | LeetCode | 1 | `LeetCode/` |
 | HackerRank | 1 | `HackerRank/` |
 | CodeChef | 1 | `CodeChef/` |
 | HackerEarth | 1 | `HackerEarth/` |
 | GFG POTD | 0 | `GFG-POTD/` |
-| **Total** | **4** | — |
+| **Total** | **4** | |
 
-## Solved Log
+## Recent Solutions
 
 | Date | Platform | Problem | Complexity | Solution |
 |---|---|---|---|---|
