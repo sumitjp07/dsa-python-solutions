@@ -9,14 +9,15 @@ Python 3 solutions for Data Structures and Algorithms problems across LeetCode, 
 | LeetCode | 3 | `LeetCode/` |
 | HackerRank | 3 | `HackerRank/` |
 | CodeChef | 3 | `CodeChef/` |
-| HackerEarth | 2 | `HackerEarth/` |
+| HackerEarth | 3 | `HackerEarth/` |
 | GFG POTD | 0 | `GFG-POTD/` |
-| **Total** | **11** | |
+| **Total** | **12** | |
 
 ## Recent Solutions
 
 | Date | Platform | Problem | Complexity | Solution |
 |---|---|---|---|---|
+| 2026-12-15 | HackerEarth | Palindrome Split | `O(n)` time, `O(1)` space | [palindrome-split.py](HackerEarth/palindrome-split.py) |
 | 2026-12-14 | LeetCode | 2088. Count Fertile Pyramids in a Land (Daily POTD) | `O(m * n)` time, `O(n)` space | [2026-12-14_count-fertile-pyramids-in-a-land.py](LeetCode/2026-12/2026-12-14_count-fertile-pyramids-in-a-land.py) |
 | 2026-12-14 | HackerRank | A Very Big Sum | `O(n)` time, `O(1)` space | [a-very-big-sum.py](HackerRank/algorithms/a-very-big-sum.py) |
 | 2026-12-14 | CodeChef | CodeChef Streak (`CS2023_STK`) | `O(n)` time, `O(1)` space | [CS2023_STK.py](CodeChef/CS2023_STK.py) |
